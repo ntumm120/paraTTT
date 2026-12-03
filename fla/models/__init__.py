@@ -39,6 +39,7 @@ from fla.models.moba import MoBAConfig, MoBAForCausalLM, MoBAModel
 from fla.models.mom import MomConfig, MomForCausalLM, MomModel
 from fla.models.nsa import NSAConfig, NSAForCausalLM, NSAModel
 from fla.models.parallax import ParallaxConfig, ParallaxForCausalLM, ParallaxModel
+from fla.models.parattt import ParaTTTConfig, ParaTTTForCausalLM, ParaTTTModel
 from fla.models.path_attn import PaTHAttentionConfig, PaTHAttentionForCausalLM, PaTHAttentionModel
 from fla.models.precond_gated_deltanet import (
     PrecondGatedDeltaNetConfig,
@@ -156,6 +157,9 @@ __all__ = [
     'PaTHAttentionConfig',
     'PaTHAttentionForCausalLM',
     'PaTHAttentionModel',
+    'ParaTTTConfig',
+    'ParaTTTForCausalLM',
+    'ParaTTTModel',
     'ParallaxConfig',
     'ParallaxForCausalLM',
     'ParallaxModel',
